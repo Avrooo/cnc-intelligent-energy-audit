@@ -1,0 +1,1 @@
+PASS: 42 frozen hashes; 174 cases; 9,156 benchmark rows; 8,004 noise trials; 21,504 timing evaluations; 10,266 follow-up executions; synthetic replay.

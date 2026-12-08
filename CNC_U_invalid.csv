@@ -1,0 +1,5 @@
+group,step,delta,model,rep
+A19,5,10,independent,1
+A19,5,10,independent,2
+A19,60,5,independent,2
+A19,60,10,independent,2

@@ -1,0 +1,24 @@
+group,timestamp,actual,samples,events,distinct_header,continuous,negative_power,eligible
+Part 1 HF-dataset/10kW.json,2020-07-13T07:40:18.115Z,/data/dataoutput/JOB2020-07-13T07_40_06.727.0.json,100875,78,True,True,1568,True
+Part 1 HF-dataset/11kW.json,2020-08-04T08:01:14.49Z,/data/dataoutput/JOB2020-08-04T07_50_57.943.0.json,105242,78,True,True,1604,True
+Part 1 HF-dataset/12_5kW.json,2020-07-13T07:33:04.037Z,/data/dataoutput/JOB2020-07-13T07_30_47.606.0.json,100576,78,True,True,1554,True
+Part 1 HF-dataset/12kW.json,2020-08-04T07:40:57.551Z,/data/dataoutput/JOB2020-08-04T07_40_03.873.0.json,103021,80,True,True,1569,True
+Part 1 HF-dataset/15kW.json,2020-07-13T07:25:58.612Z,/data/dataoutput/JOB2020-07-13T07_23_59.772.0.json,104211,78,True,True,1581,True
+Part 1 HF-dataset/17_5kW.json,2020-07-13T07:19:14.645Z,/data/dataoutput/JOB2020-07-13T07_16_51.362.0.json,100475,78,True,True,1585,True
+Part 1 HF-dataset/20kW.json,2020-07-13T07:00:01.452Z,/data/dataoutput/JOB2020-07-13T06_59_14.826.0.json,100500,78,True,True,1505,True
+Part 1 HF-dataset/2kW.json,2020-07-13T07:11:13.862Z,/data/dataoutput/JOB2020-07-13T07_07_44.967.0.json,112262,77,True,True,1569,True
+Part 1 HF-dataset/5kW.json,2020-07-13T07:54:05.387Z,/data/dataoutput/JOB2020-07-13T07_52_06.596.0.json,102313,78,True,True,1529,True
+Part 1 HF-dataset/7_5kW.json,2020-07-13T07:47:30.686Z,/data/dataoutput/JOB2020-07-13T07_44_42.744.0.json,102388,78,True,True,1577,True
+Part 1 HF-dataset/8kW.json,2020-08-04T08:25:48.898Z,/data/dataoutput/JOB2020-08-04T08_23_18.293.0.json,102078,78,True,True,1552,True
+Part 1 HF-dataset/9kW.json,2020-08-04T08:13:44.396Z,/data/dataoutput/JOB2020-08-04T08_11_19.988.0.json,102089,78,True,True,1563,True
+Part 2 HF-dataset/10kW.json,2020-08-04T08:48:47.317Z,/data/dataoutput/JOB2020-08-04T08_46_08.192.0.json,93012,93,True,True,1587,True
+Part 2 HF-dataset/11kW.json,2020-08-04T08:07:27.027Z,/data/dataoutput/JOB2020-08-04T08_06_08.271.0.json,93526,92,True,True,1530,True
+Part 2 HF-dataset/12_5kW.json,2020-08-04T08:55:10.451Z,/data/dataoutput/JOB2020-08-04T08_52_12.560.0.json,92212,93,True,True,1555,True
+Part 2 HF-dataset/12kW.json,2020-08-04T07:47:02.14Z,/data/dataoutput/JOB2020-08-04T07_46_10.770.0.json,92314,93,True,True,1527,True
+Part 2 HF-dataset/15kW.json,2020-08-04T09:02:01.553Z,/data/dataoutput/JOB2020-08-04T08_58_57.077.0.json,92561,93,True,True,1553,True
+Part 2 HF-dataset/17_5kW.json,2020-08-04T09:08:29.434Z,/data/dataoutput/JOB2020-08-04T09_05_54.847.0.json,95417,93,True,True,1565,True
+Part 2 HF-dataset/20kW.json,2020-08-04T09:14:21.154Z,/data/dataoutput/JOB2020-08-04T09_11_51.196.0.json,93295,93,False,True,1571,False
+Part 2 HF-dataset/5kW.json,2020-08-04T08:36:32.386Z,/data/dataoutput/JOB2020-08-04T08_34_03.105.0.json,94420,93,True,True,1543,True
+Part 2 HF-dataset/7_5kW.json,2020-08-04T08:42:42.562Z,/data/dataoutput/JOB2020-08-04T08_39_55.689.0.json,94916,93,True,True,1564,True
+Part 2 HF-dataset/8kW.json,2020-08-04T08:30:17.568Z,/data/dataoutput/JOB2020-08-04T08_30_02.878.0.json,92518,93,True,True,1502,True
+Part 2 HF-dataset/9kW.json,2020-08-04T08:18:43.677Z,/data/dataoutput/JOB2020-08-04T08_18_19.917.0.json,92090,93,True,True,1486,True

@@ -1,0 +1,2 @@
+V5 FIGURE DATA
+Original archived CSVs and CMX600V power/MES sources are retained. illustrative_* CSVs are mathematical teaching examples only; paired_* files and fixed_transcript_regime.npz are descriptive transformations. No new experimental outcomes. See manuscript and verification report for assumptions and limitations. Full raw CNC datasets remain in their original repositories. Respect dataset licensing terms before public redistribution.

@@ -1,0 +1,13 @@
+{
+  "frozen_hashes": 42,
+  "exhaustive_states": 1938,
+  "pair_extrema": 1080,
+  "monotone_refinements": 540,
+  "two_round_cases": 540,
+  "first_batch_nonanticipation": 540,
+  "prediction_feasible": 180,
+  "clock_coupled_cases": 180,
+  "reserved_transcripts": 2610,
+  "stored_benchmark_rows": 9156,
+  "stored_robust_rows": 21504
+}

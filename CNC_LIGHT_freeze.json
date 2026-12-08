@@ -1,0 +1,26 @@
+{
+  "primary_selective_policy": "solve_light, method=cost, p=3, max_batch=16",
+  "comparator": "solve_vector, old.solve cost, fixed batches 8 and 16, screened bulk, all boundary bulk",
+  "network_profile": {
+    "RTT_ms": 1,
+    "Mbps": 1,
+    "bytes_per_query": 16,
+    "bytes_per_round": 40
+  },
+  "margin": "0.001 * maximum initial reporting interval energy",
+  "reserved_protocol": "CNC_LIGHT_third.py; regular native grid, phase 0, reporting interval max(5 native samples, ceil(1/dt)), top K=1,3,5; all >=10 nonoverlapping eligible events; abstentions included; no third dataset observations inspected",
+  "selection": "Lightweight planner preferred for lower compute on previously examined datasets, not universal superiority. No retuning on reserved dataset.",
+  "sha256": {
+    "CNC_LIGHT.py": "4818fb9cbc2adc3487ab8ccec363dd7c7438ae821e8e64eaf3af646be2e561da",
+    "CNC_LIGHT_benchmark.py": "863fac3da5d2f69e48db010c4dfec996b3c3e3d44e96d49a51c3e6e61c81af69",
+    "CNC_LIGHT_third.py": "aa34d09d5510886154b6198e5e309cd8c744f6a11b0547d8a8430cf20e81d10d",
+    "CNC_COST.py": "2817cf1c25c087c68f1d7970fe0f5e6cfbe267d48be9cbd1c045cd5b82a525b2",
+    "CNC_COST_frozen.py": "f375b3aba04152c7e97e04b2e981c246b9ca69f21182d115f951feb8afc124fc",
+    "CNC_E11_E17.py": "dbc6550d4ed7adf025ff120cb1dbd9238ae11f955b43fd0b787d694f8cb5f9a3",
+    "CNC_E07_E10.py": "2d6d4264e283089635aa5b922a4c2caa4192d5c0fa09968d0455807229f1e8c6",
+    "CNC_transfer_frozen.py": "4bb4dbb1e24a601bb1ef3417193dd06bd22d5af1c7337051fe68dcc3ee7e17dd",
+    "CNC_PMCA.py": "dcf049d83bf11a1425c24ac9feaed817cc4063b6700f80043d9b9cad2d288f6b",
+    "CNC_V01_V02_V06.py": "b348b299d8bf2dc18551a8473b0ebb21a8a7f011acae02bccaf233fc5581140b",
+    "CNC_W01_W03.py": "bee28cc488a2b404d5edce85e0e94d017a32933cc4adf7e47273689e5d8ffbcb"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "phase": 4,
+  "profiles": [
+    [
+      "constrained",
+      0.1,
+      0.1
+    ],
+    [
+      "balanced",
+      1.0,
+      1.0
+    ],
+    [
+      "remote",
+      50.0,
+      10.0
+    ]
+  ],
+  "estimates": {
+    "constrained:1": 20.14,
+    "constrained:3": 20.14,
+    "constrained:5": 22.700000000000003,
+    "balanced:1": 4.984,
+    "balanced:3": 4.6,
+    "balanced:5": 4.304,
+    "remote:1": 100.2048,
+    "remote:3": 100.192,
+    "remote:5": 100.192
+  },
+  "source_sha256": {
+    "CNC_COST.py": "2817cf1c25c087c68f1d7970fe0f5e6cfbe267d48be9cbd1c045cd5b82a525b2",
+    "CNC_COST_frozen.py": "f375b3aba04152c7e97e04b2e981c246b9ca69f21182d115f951feb8afc124fc"
+  },
+  "note": "Same 51 production segments, new reporting offset; not a new machine. Router uses development estimates, designed after phase-2 results were examined."
+}

@@ -1,0 +1,24 @@
+verified 42
+Part 1 HF-dataset/10kW.json 100875 78 True
+Part 1 HF-dataset/11kW.json 105242 78 True
+Part 1 HF-dataset/12_5kW.json 100576 78 True
+Part 1 HF-dataset/12kW.json 103021 80 True
+Part 1 HF-dataset/15kW.json 104211 78 True
+Part 1 HF-dataset/17_5kW.json 100475 78 True
+Part 1 HF-dataset/20kW.json 100500 78 True
+Part 1 HF-dataset/2kW.json 112262 77 True
+Part 1 HF-dataset/5kW.json 102313 78 True
+Part 1 HF-dataset/7_5kW.json 102388 78 True
+Part 1 HF-dataset/8kW.json 102078 78 True
+Part 1 HF-dataset/9kW.json 102089 78 True
+Part 2 HF-dataset/10kW.json 93012 93 True
+Part 2 HF-dataset/11kW.json 93526 92 True
+Part 2 HF-dataset/12_5kW.json 92212 93 True
+Part 2 HF-dataset/12kW.json 92314 93 True
+Part 2 HF-dataset/15kW.json 92561 93 True
+Part 2 HF-dataset/17_5kW.json 95417 93 True
+Part 2 HF-dataset/20kW.json 93295 93 False
+Part 2 HF-dataset/5kW.json 94420 93 True
+Part 2 HF-dataset/7_5kW.json 94916 93 True
+Part 2 HF-dataset/8kW.json 92518 93 True
+Part 2 HF-dataset/9kW.json 92090 93 True

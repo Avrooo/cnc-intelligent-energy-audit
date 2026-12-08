@@ -1,0 +1,14 @@
+ profile comparator  n  median_difference_ms    q25_ms     q75_ms  proposed_faster  pooled_reduction_pct
+balanced       bulk  9             -0.860760 -1.664847   0.036071                3            -29.536565
+balanced    CAS-row  9              0.299067 -0.030889   1.381250                6             19.437050
+balanced   CAS-pair  9              0.343022 -0.060737   0.926847                6             15.305694
+balanced     vector  9             11.588597  8.920809  23.443662                9             71.009157
+     low       bulk  9              3.601986  0.009020   9.743315                7             24.216076
+     low    CAS-row  9              1.083845 -0.039138   1.715199                5              6.396773
+     low   CAS-pair  9              1.787007 -0.001211   3.104422                6             10.126531
+     low     vector  9             24.593132 10.573613  35.251119                9             61.459939
+  remote       bulk  9             -0.138910 -0.179892   0.047399                3             -0.256544
+  remote    CAS-row  9              0.025580 -0.032578   0.250798                5              0.433623
+  remote   CAS-pair  9             -0.018096 -0.246927   0.029820                3             -0.109920
+  remote     vector  9             16.018774  8.604281 119.924222                9             23.734802
+PASS: log and manifest integrity

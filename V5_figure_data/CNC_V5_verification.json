@@ -1,0 +1,173 @@
+{
+  "math_objects_preserved": 91,
+  "figure_count": 12,
+  "tables": 11,
+  "references": 49,
+  "archive_hashes_matching": 60,
+  "archive_hashes_total": 60,
+  "unmatched_hashes": [],
+  "frozen_configurations": 174,
+  "eligible": 155,
+  "abstentions": 19,
+  "benchmark_rows": 9156,
+  "noise_rows": 8004,
+  "initial_timestamp_rows": 2250,
+  "secondary_timing_rows": 21504,
+  "additional_comparison_rows": 10266,
+  "max_cost_summary_reconstruction_error": 7.105427357601002e-15,
+  "shared_recovery": [
+    687,
+    792
+  ],
+  "independent_recovery": [
+    184,
+    222
+  ],
+  "TIFF": [
+    {
+      "figure": 1,
+      "pixels": [
+        4111,
+        2640
+      ],
+      "dpi": [
+        "600.0",
+        "600.0"
+      ],
+      "mode": "RGB"
+    },
+    {
+      "figure": 2,
+      "pixels": [
+        4111,
+        2630
+      ],
+      "dpi": [
+        "600.0",
+        "600.0"
+      ],
+      "mode": "RGB"
+    },
+    {
+      "figure": 3,
+      "pixels": [
+        4111,
+        2601
+      ],
+      "dpi": [
+        "600.0",
+        "600.0"
+      ],
+      "mode": "RGB"
+    },
+    {
+      "figure": 4,
+      "pixels": [
+        4111,
+        3472
+      ],
+      "dpi": [
+        "600.0",
+        "600.0"
+      ],
+      "mode": "RGB"
+    },
+    {
+      "figure": 5,
+      "pixels": [
+        4111,
+        2802
+      ],
+      "dpi": [
+        "600.0",
+        "600.0"
+      ],
+      "mode": "RGB"
+    },
+    {
+      "figure": 6,
+      "pixels": [
+        4111,
+        3472
+      ],
+      "dpi": [
+        "600.0",
+        "600.0"
+      ],
+      "mode": "RGB"
+    },
+    {
+      "figure": 7,
+      "pixels": [
+        4111,
+        2746
+      ],
+      "dpi": [
+        "600.0",
+        "600.0"
+      ],
+      "mode": "RGB"
+    },
+    {
+      "figure": 8,
+      "pixels": [
+        4111,
+        2949
+      ],
+      "dpi": [
+        "600.0",
+        "600.0"
+      ],
+      "mode": "RGB"
+    },
+    {
+      "figure": 9,
+      "pixels": [
+        4111,
+        2240
+      ],
+      "dpi": [
+        "600.0",
+        "600.0"
+      ],
+      "mode": "RGB"
+    },
+    {
+      "figure": 10,
+      "pixels": [
+        4111,
+        1729
+      ],
+      "dpi": [
+        "600.0",
+        "600.0"
+      ],
+      "mode": "RGB"
+    },
+    {
+      "figure": 11,
+      "pixels": [
+        4111,
+        3762
+      ],
+      "dpi": [
+        "600.0",
+        "600.0"
+      ],
+      "mode": "RGB"
+    },
+    {
+      "figure": 12,
+      "pixels": [
+        4111,
+        2078
+      ],
+      "dpi": [
+        "600.0",
+        "600.0"
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "notes": "Archive-level checks only; not a rerun of acquisition experiments or a complete independent mathematical proof audit."
+}

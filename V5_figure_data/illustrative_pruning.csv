@@ -1,0 +1,4 @@
+event,initial_L,initial_U,plan_L,plan_U,pruned_L,pruned_U
+1,4.0,8.0,8.0,8.0,4.0,8.0
+2,1.0,4.0,2.0,2.0,2.0,2.0
+3,1.0,1.0,1.0,1.0,1.0,1.0

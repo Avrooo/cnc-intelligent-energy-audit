@@ -1,0 +1,12 @@
+{
+  "transcript_bounds": 3132,
+  "real_valid_plans": 166,
+  "real_single_deletion_checks": 1759,
+  "synthetic_cases": 600,
+  "synthetic_valid_plans": 580,
+  "synthetic_sufficient_error_cases": 10,
+  "synthetic_deletion_checks": 2929,
+  "synthetic_pair_checks": 9600,
+  "small_oracle_cases": 0,
+  "direct_and_frozen_repeat_transcript_bounds": 3132
+}

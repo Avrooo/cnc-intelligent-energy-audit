@@ -1,0 +1,8 @@
+W01-W03 research pilot: contracted cumulative-energy witnesses.
+Run from the original CNC workspace containing the uploaded data and earlier CNC implementations (CNC_E11_E17.py, CNC_V01_V02_V06.py and their dependencies).
+Commands:
+  OPENBLAS_NUM_THREADS=1 python CNC_W01_W03.py synthetic
+  OPENBLAS_NUM_THREADS=1 python CNC_W02_verify_worlds.py
+  OPENBLAS_NUM_THREADS=1 python CNC_W01_W03.py 500Hz
+  OPENBLAS_NUM_THREADS=1 python CNC_W01_W03.py 1Hz
+Real-data runs use matched eligible cases from CNC_V03_V05_{source}.csv (36 development, 93 external), not all 696 earlier cases. Margin is 0.001 times maximum initial reporting-bin energy; acquisition is retrospective with exact measurements. Witness policies query a selected complete witness in an informed order, stopping early if certified. The old policy here uses score ordering within witnesses, unlike the earlier chronological policy. Overlap searches alternative pair seeds and two deletion orders; it is not an exact minimum-cardinality witness solver. Optimistic bounds use only observed interval totals and candidate geometry. The threshold feasibility relaxation is conservative, with EPS=1e-7 in normalized units. Original proved witness serves as fallback if relaxation does not certify a seed. Alternative-world validation enumerates integer allocations of small totals, not all continuous worlds; analytical reasoning is needed for general claims. All policies evaluated in real data are on margin-eligible cases selected retrospectively for benchmarking; practical algorithm must also handle abstention. This package does not establish industrial deployment or superiority to PGTO/PMCA. Includes references to prior code by import, not a standalone full dataset distribution.
