@@ -1,2 +1,2 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Keep LF line endings on every system, because the frozen files are checked by hash
+* text=auto eol=lf

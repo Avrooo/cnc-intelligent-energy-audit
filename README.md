@@ -1,96 +1,68 @@
-# Physics-guided intelligent information acquisition for reliable energy-audit decisions in CNC manufacturing
+# A certification method for identifying the highest-energy machining operations
 
-Research code and numerical evidence accompanying the preserved V10 manuscript prepared for the *Journal of Intelligent Manufacturing*. This is a research reproduction archive, not a deployed industrial historian or an accepted article.
+Code, results and figures for the paper *"A certification method for identifying the highest-energy machining operations from coarse meter reports and production records"* by Sakib Shahrear Avro.
 
-## What the method does
+A factory meter often reports only the total energy used so far, every few seconds or minutes. A report that covers parts of two operations does not show how the energy was divided between them. The method takes these reports and the known start and end times of the operations, and then
 
-Given periodic cumulative-energy observations and known disjoint manufacturing-event intervals, the primary method screens irrelevant events, predicts feasible cumulative values, prunes a predicted retrieval batch, and verifies the decision with actual returned values. If needed, screened fallback completes the nominal procedure in at most two rounds under its assumptions. The separate moving-threshold refinement and clock-uncertainty extension are exploratory follow-up investigations.
+1. tests whether a list of the K highest-energy operations is proven by the data,
+2. fetches the few missing readings that decide the question, in at most two requests for exact data and known operation boundaries,
+3. returns a certified list, or says that the ranking cannot be certified.
 
-## Quick start (no original datasets required)
+This is research code tested on recorded data. It is not a plant system, and it does not measure energy savings.
 
-Install Python 3.13 and dependencies, then run the snapshot/synthetic check:
+## Check the results in one minute (no raw data needed)
+
+Python 3.13 is recommended.
 
 ```bash
 python -m pip install -r requirements.txt
-python verify_repository.py
-python verify_network_logs.py
+python verify_repository.py                              # 42 file hashes and the archived results
+python verify_network_logs.py                            # logs of the TCP prototype
+python certification_paper/check_paper_numbers.py        # main numbers of the paper, from the tables
+python certification_paper/check_theorem3.py             # Theorem 3 against a full search, 400 cases
+python certification_paper/make_figures.py               # Figures 2 to 8 (Figure 1 needs the CMX600V files)
 ```
 
-The check validates 42 unchanged code hashes, the archived correctness and execution counts, and a small synthetic replay. It does not rerun the complete real-data benchmarks.
+## Where to find things
 
-## Reproduce the real-data studies
-
-The original experimental scripts deliberately retain their hard-coded `/mnt/data` paths and original bytes so the freeze hashes remain valid. On Windows, macOS or Linux, Docker is the recommended compatibility route. From the extracted repository directory:
-
-```bash
-docker build -t cnc-audit .
-docker run --rm -it -v "${PWD}:/mnt/data" cnc-audit bash
-```
-
-On Windows PowerShell `${PWD}` resolves to the current directory; use a Docker-accessible local directory. On native Linux you may instead place a working copy at `/mnt/data`, install the requirements, and run commands there. Use a disposable working copy to avoid replacing the archived CSVs. Stage the authorized original files listed in [DATA_SOURCES.md](DATA_SOURCES.md).
-
-Run inside the container:
-
-```bash
-python CNC_FINAL_external.py germany
-python CNC_FINAL_external.py graz
-python prepare_case_cache.py
-```
-
-Then, for a fresh rerun (the scripts otherwise resume from existing outputs):
-
-```bash
-rm -f CNC_FINAL_benchmark.csv CNC_FINAL_noise.csv
-python CNC_FINAL_benchmark.py CMX600V
-python CNC_FINAL_benchmark.py Graz
-python CNC_FINAL_robustness.py timestamp
-python CNC_FINAL_robustness.py noise
-python CNC_FINAL_oracle_robust.py
-python CNC_FINAL_robust_summary.py
-python CNC_U01_U04.py
-python CNC_U_summary.py
-python CNC_V3_comparison.py
-python CNC_V3_batch.py
-python CNC_V3_direct.py
-python CNC_U05_audit.py
-python CNC_V3_audit.py
-python generate_figures.py
-```
-
-The case cache is regenerated locally and must not be loaded from an untrusted source. Timing and bootstrap summaries derived from new timings may differ; keep the archived CSVs as the paper's reported snapshot. Earlier development scripts are included for transparency, not an instruction to retune the frozen algorithm. The Michigan audit script writes a new freeze manifest at import, so run Michigan-only replication in a separate disposable copy; never overwrite the original 42-file manifest used for the reserved validation.
-
-## Repository guide
-
-| File or group | Purpose |
+| Place | Content |
 |---|---|
-| `CNC_T01_T04.py`, `speculative()` | Primary two-round policy; screened bulk and related comparators |
-| `CNC_E11_E17.py`, `CNC_PMCA.py`, `CNC_LIGHT.py`, `CNC_COST.py` | Bound evaluation, prospective profile and supporting algorithms |
-| `CNC_MICHIGAN_freeze.json` | Original 42-file freeze manifest (historical filename) |
-| `CNC_FINAL_external.py`, `CNC_FINAL_*results.csv` | Reserved-data validation and data audits |
-| `CNC_FINAL_benchmark.py`, `CNC_FINAL_benchmark*.csv` | Controlled comparisons: 9,156 executions |
-| `CNC_FINAL_robustness.py`, `CNC_FINAL_noise*.csv`, `CNC_FINAL_timestamp*.csv` | Bounded error tests and full-information reference |
-| `CNC_U01_U04.py`, `CNC_U_results.csv` | Secondary timestamp extension: 21,504 evaluations |
-| `CNC_V3_comparison.py`, `CNC_V3_batch.py`, `CNC_V3_direct.py` | Follow-up CAS-inspired comparisons and moving-threshold refinement |
-| `CNC_U05_audit.py`, `CNC_V3_audit.py` | Proof and implementation verification |
-| `figures/` | Archived 13 V8 figure masters, PNG, PDF and SVG |
-| `generate_figures.py`, `CNC_V5_figures.py`, `generate_v8_split_figures.py` | Rebuild figures with original numbering mapped to V8 |
-| `V5_figure_data/` | Archived summaries and illustrative data; excludes raw source copies |
-| `CNC_*README.txt` | Phase-level protocol and historical instructions |
+| [`certification_paper/`](certification_paper/README.md) | **Everything added for the current paper**: figures, tables, new analyses, checks, and a list that links each table and figure to its script |
+| Files named `CNC_*` in the main folder | The frozen method and its archived results. 42 files are protected by hashes in `CNC_MICHIGAN_freeze.json`, so they keep their names, place and content |
+| `CNC_T01_T04.py` | The two-round procedure, `speculative()`, and full screened retrieval, `bulk()` |
+| `CNC_FINAL_external.py` | Evaluation on the two reserved data sets |
+| `CNC_FINAL_benchmark*`, `CNC_FINAL_noise*`, `CNC_FINAL_timestamp*`, `CNC_U_*` | Frozen benchmark, energy error, timing error |
+| `CNC_V3_*`, `CNC_NETWORK_*`, `network_trial*.py` | Comparison with adapted rules; TCP prototype ([README_TCP.md](README_TCP.md)) |
+| [`DATA_SOURCES.md`](DATA_SOURCES.md) | Where to download the public data sets and which file names to use |
+| `figures/`, `manuscript_artwork/`, `V5_figure_data/`, `generate_*figures.py` | Figures of earlier versions of the paper. **Not used in the current paper** |
+| [`docs/README_v1_archive.md`](docs/README_v1_archive.md) | README of release v1.0.0, with the steps for rerunning the full frozen benchmark |
 
-## Scope and reported evidence
+## Repeat the new analyses on the original data
 
-The reserved benchmark covers 174 configurations from 22 Graz recordings and 12 CMX600V production orders: 155 margin-eligible certifications and 19 appropriate abstentions. The reported combined-cost reductions of 22.1–45.6% refer to the strongest original comparators in the specified low-bandwidth profile. Later matched-batch adapters are competitive in some groups; the method is not uniformly faster. The main benchmark uses modeled communication costs; the added TCP prototype measures loopback request–response time with application-level link emulation. No factory network was measured. The robustness extension is not subject to the primary two-round guarantee, and its shared-offset results are not independent validation. Calibration and joint error validation remain open.
+The raw data are not included. Download them from the providers listed in [DATA_SOURCES.md](DATA_SOURCES.md) and put them in one folder, for example `rawdata/`, which Git ignores. Then run
 
-## Citation and release
+```bash
+cd certification_paper
+python replay_check.py ../rawdata
+python cmx_ranking_by_interval.py ../rawdata
+python cmx_additional_analyses.py ../rawdata
+python cmx_followup_analyses.py ../rawdata
+python cmx_gap_sensitivity.py ../rawdata
+python graz_followup_analyses.py ../rawdata/w35nf2fw5m-1.zip
+python make_figures.py ../rawdata
+```
 
-Cite the manuscript by its title above, the repository release when published, and the original data providers in DATA_SOURCES.md. No journal acceptance or DOI is asserted. Choose a code license only after author/institutional approval; third-party datasets retain their own terms. See [PUBLICATION_CHECKLIST.md](PUBLICATION_CHECKLIST.md).
+New files go to `certification_paper/rerun/`, so the archived tables are never overwritten.
 
-## V10 TCP historian validation
+## How to read the numbers
 
-The V10 addition includes the archived 495 executions across eleven completed configurations, five policies, three network profiles and three repetitions. All 405 eligible runs certified; 90 ineligible runs abstained; no incorrect certificates were recorded. The low-bandwidth pooled median reduction is 24.2% versus screened bulk and 6.4% versus CAS-inspired row batching. This is a small, previously examined subset with application-level pacing, not independent factory validation. See [README_TCP.md](README_TCP.md) for the protocol, incomplete case and rerun instructions. `CNC_NETWORK_source_medians.csv` additionally provides source-specific timing summaries.
+- The 174, 304, 972 and 1,566 cases in the paper are repeated evaluations of 12 production orders and 22 recordings. They are not independent experiments.
+- The meter and clock error bounds are imposed test conditions. They are not specifications of the machines' meters or clocks.
+- The analyses in `certification_paper/` were added after the frozen evaluation and are exploratory.
+- A correct ranking shows which operations used the most energy. It does not show how much energy could be saved.
 
-The archived V8 code-generated figure masters are unchanged. `manuscript_artwork/` separately holds the exact 13 embedded images from the preserved V10 manuscript and a byte-match manifest; not all of these later images are identical to the archived programmatic masters. Review provenance and the known Figure 6 flowchart inconsistency before publication. No provenance certification is asserted for later artwork.
+## Citation and data rights
 
-The CMX event table supplied in the TCP archive is a derived staging input and remains ignored by Git pending authorization; regenerate it from authorized sources when needed. The original raw histories are not included. Do not publish any restricted source-derived data or artwork without permission.
+Please cite the paper, the release of this repository that you used, and the original data providers. Citation details are in `CITATION.cff`. Release v1.0.0 is archived at https://doi.org/10.5281/zenodo.24987955 and does not contain the `certification_paper/` folder. The third-party data sets keep their own terms.
 
-The complete V10 supplement is provided separately as Online Resource 1. No DOI or license is invented.
+The scripts in `certification_paper/` were prepared with Claude Opus 5.5 (Anthropic), as declared in the paper.

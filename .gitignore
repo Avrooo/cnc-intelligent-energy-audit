@@ -6,7 +6,7 @@ __pycache__/
 *.npz
 !V5_figure_data/fixed_transcript_regime.npz
 *Machining*.zip
-w35nf2fw5m-1.zip
+w35nf2fw5m*.zip
 archive.zip
 bayesian-milling-monitoring-hbaf-main.zip
 data_v1_0_1.csv
@@ -19,3 +19,5 @@ V5_figures/
 V8_figures/
 figures_rebuilt/
 .DS_Store
+rawdata/
+certification_paper/rerun/
